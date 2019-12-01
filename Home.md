@@ -1,0 +1,1 @@
+U ovoj nedelji sam implementirao kretanje objekta na strelice i granice kretanja objekta.
