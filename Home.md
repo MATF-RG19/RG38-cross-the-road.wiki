@@ -1,4 +1,4 @@
-Nedelja 1:
+![](https://github.com/MATF-RG19/RG38-cross-the-road/blob/master/Screenshots/ctr.gif)Nedelja 1:
 U ovoj nedelji sam napravio objekat kao kvadar, implementirao kretanje objekta na strelice i ustanovio granice kretanja objekta. Implementirano je i uvecavanje brojaca koji sadrzi broj poena, tako da se uvecava za svako kretanje unapred.
 ![](https://github.com/MATF-RG19/RG38-cross-the-road/blob/master/Screenshots/prva_nedelja.png)
 
